@@ -24,5 +24,6 @@ The following table describes the Meta Data used for our Virtual Suspect:
 | Tag           | Value          | Description                                   | 
 |---------------|----------------|-----------------------------------------------|
 |negative-answer| zero-cardinalty| the Answer is empty because no match was found|
-|               | non-remember   | Agent can't remember the answer               |
-|               | denial         | Agent does not want to answer the question    |
+|negative-answer| non-remember   | Agent can't remember the answer               |
+|negative-answer| denial         | Agent does not want to answer the question    |
+|special-answer | irrelevant     | Agent thinks he should not talk about it      |
